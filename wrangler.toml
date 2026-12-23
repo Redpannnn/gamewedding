@@ -1,0 +1,13 @@
+# ============================================================
+# Konfigurasi Cloudflare Pages (wrangler v3)
+# Dipakai oleh `npm run preview:cf` dan `npm run deploy:cf`
+# ============================================================
+
+name = "game-wedding"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+
+# Kredensial Turso TIDAK ditulis di sini.
+# - Produksi : Settings -> Environment variables di dashboard Cloudflare Pages
+# - Lokal    : file .dev.vars (lihat .dev.vars.example)

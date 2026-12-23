@@ -1,0 +1,18 @@
+# dependensi & build
+node_modules/
+.next/
+.vercel/
+out/
+
+# kredensial — jangan pernah di-commit
+.env
+.env.local
+.env*.local
+.dev.vars
+
+# data lokal lama (sekarang pakai Turso)
+data/
+
+# lain-lain
+*.log
+.DS_Store

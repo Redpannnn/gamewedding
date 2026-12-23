@@ -1,0 +1,5 @@
+# Salin file ini jadi .dev.vars untuk `npm run preview:cf`
+# (emulasi Cloudflare Pages secara lokal). Format sama dengan .env.
+
+TURSO_DATABASE_URL=
+TURSO_AUTH_TOKEN=
